@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/harvard-template-for-freshers?ref=github)
 
-![Harvard Template for Freshers template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2239b-9884-74e9-adf1-09af46ba44dd/1796180509694.webp)
+![Harvard Template for Freshers](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2239b-9884-74e9-adf1-09af46ba44dd/1796180509694.webp)
 
 [Download the sample PDF](harvard-template-for-freshers.pdf)
 
