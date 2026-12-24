@@ -13,6 +13,14 @@ Harvard Template for Freshers is a classic, one-page, single-column resume templ
 - Internships and training, leadership and activities
 - Certifications and achievements, single column, A4, ATS friendly
 
+## Who this is for
+
+Students and graduates of Harvard Template for Freshers (HARVARD UNIVERSITY) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+Harvard Template for Freshers resume template, Harvard Template for Freshers resume, Harvard Template for Freshers CV, HARVARD UNIVERSITY resume template, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
